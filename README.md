@@ -10,7 +10,7 @@ Use a fresh Python 3.12 environment with Jupyter, NumPy, pandas, SciPy, statsmod
 
 ## Version and scope
 
-This review version adds an explicit lymphocyte summary, a post hoc comparison excluding patient 11, double-precision sign-flip testing and replacement of the paired-results CSV on repeated runs. It has not been rerun end to end. The archived run underlying the manuscript uses a different matrix loader and bootstrap implementation. Clustering and downstream estimates may vary with the environment. The study's supporting archive contains the executed workflow and the separate bulk survival and methylation analyses.
+This review version adds an explicit lymphocyte summary, a post hoc comparison excluding patient 11, double-precision sign-flip testing and replacement of the paired-results CSV on repeated runs. It has not been rerun end to end. The analysis reported in the manuscript used a different matrix loader and bootstrap implementation. Clustering and downstream estimates may vary with the environment. This repository covers the single-cell analysis only. The bulk survival and methylation analyses are separate from this workflow.
 
 No specimen-level data or notebook outputs are distributed here. The [MIT license](LICENSE) covers the code. Source datasets and reference resources retain their own terms.
 
